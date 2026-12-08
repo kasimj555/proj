@@ -1,0 +1,13 @@
+Metadata-Version: 2.4
+Name: uav_nav
+Version: 1.0.0
+Summary: RL-навигация БПЛА среди неизвестных препятствий (PX4 SITL + Gazebo Harmonic + ROS 2 Jazzy)
+Requires-Python: >=3.10
+Requires-Dist: numpy>=1.26
+Requires-Dist: gymnasium>=1.0
+Requires-Dist: stable-baselines3>=2.3
+Requires-Dist: torch>=2.4
+Requires-Dist: pyyaml
+Requires-Dist: matplotlib
+Requires-Dist: pandas
+Requires-Dist: tensorboard

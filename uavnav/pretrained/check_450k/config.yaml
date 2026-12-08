@@ -1,0 +1,134 @@
+camera:
+  width: 32
+  height: 24
+  hfov_deg: 66.0
+  vfov_deg: 46.0
+  max_range: 10.0
+  pitch_deg: 0.0
+  frame_stack: 3
+  noise_rel_std: 0.02
+  dropout: 0.02
+  tilt_noise_deg: 3.0
+drone:
+  radius: 0.4
+  v_forward:
+  - -0.5
+  - 3.0
+  v_lateral: 1.0
+  v_vertical: 1.0
+  yaw_rate: 1.2
+  tau_xy:
+  - 0.25
+  - 0.5
+  tau_z:
+  - 0.25
+  - 0.5
+  tau_yaw:
+  - 0.12
+  - 0.3
+  acc_xy:
+  - 2.5
+  - 4.0
+  acc_z:
+  - 1.5
+  - 3.0
+  latency_steps:
+  - 0
+  - 1
+  pos_noise: 0.02
+  vel_noise: 0.05
+  wind_max: 0.3
+env:
+  dt: 0.1
+  substeps: 5
+  max_steps: 600
+  goal_radius: 1.0
+  z_min: 0.4
+  z_max: 5.0
+  goal_dist:
+  - 8.0
+  - 26.0
+  goal_z:
+  - 1.0
+  - 3.5
+  start_z:
+  - 1.0
+  - 3.0
+  arena: 30.0
+  start_clearance: 1.5
+  goal_dist_norm: 20.0
+reward:
+  progress: 1.0
+  step: -0.01
+  success: 10.0
+  collision: -10.0
+  out_of_bounds: -10.0
+  clearance_dist: 1.0
+  clearance: -0.1
+  action_rate: -0.02
+  heading: -0.01
+curriculum:
+  start: 0.15
+  increment: 0.1
+  success_threshold: 0.7
+  window: 200
+  min_episodes: 150
+  max: 1.0
+worldgen:
+  n_static:
+  - 6
+  - 34
+  n_dynamic:
+  - 0
+  - 6
+  dyn_speed:
+  - 0.3
+  - 1.5
+  corridor_fraction: 0.55
+  wall_height: 8.0
+  type_weights:
+    column: 0.24
+    low_block: 0.14
+    beam: 0.16
+    window_wall: 0.14
+    gate: 0.1
+    platform: 0.14
+    stump: 0.08
+train:
+  algo: PPO
+  total_timesteps: 6000000
+  n_envs: 0
+  n_steps: 512
+  batch_size: 1024
+  n_epochs: 5
+  learning_rate: 0.0003
+  lr_final: 5.0e-05
+  gamma: 0.99
+  gae_lambda: 0.95
+  clip_range: 0.2
+  ent_coef: 0.005
+  vf_coef: 0.5
+  max_grad_norm: 0.5
+  target_kl: 0.03
+  log_std_init: -0.5
+  checkpoint_every: 100000
+  eval_every: 60000
+  eval_episodes: 12
+ros:
+  topic_local_position: /fmu/out/vehicle_local_position_v1
+  topic_attitude: /fmu/out/vehicle_attitude
+  topic_status: /fmu/out/vehicle_status_v2
+  topic_cloud: /depth_camera/points
+  topic_global_path: /uav/global_path
+  takeoff_height: 2.0
+  spawn_gz:
+  - 0.0
+  - 0.0
+  - 0.0
+  path_lookahead: 4.0
+  path_timeout: 3.0
+  depth_timeout: 0.3
+  real_hfov_deg: 73.0
+  real_vfov_deg: 58.0
+  safety_layer: true
+  brake_distance: 0.6

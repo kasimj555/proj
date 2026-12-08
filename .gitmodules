@@ -1,0 +1,12 @@
+[submodule "ros2_ws/src/LIO-SAM"]
+	path = ros2_ws/src/LIO-SAM
+	url = https://github.com/TixiaoShan/LIO-SAM.git
+[submodule "ros2_ws/src/octomap_rviz_plugins-release"]
+	path = ros2_ws/src/octomap_rviz_plugins-release
+	url = https://github.com/ros2-gbp/octomap_rviz_plugins-release.git
+[submodule "ros2_ws/src/px4_msgs"]
+	path = ros2_ws/src/px4_msgs
+	url = https://github.com/PX4/px4_msgs.git
+[submodule "ros2_ws/src/px4_ros_com"]
+	path = ros2_ws/src/px4_ros_com
+	url = https://github.com/PX4/px4_ros_com.git

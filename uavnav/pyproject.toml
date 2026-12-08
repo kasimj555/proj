@@ -1,0 +1,25 @@
+[build-system]
+requires = ["setuptools>=61"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "uav_nav"
+version = "1.0.0"
+description = "RL-навигация БПЛА среди неизвестных препятствий (PX4 SITL + Gazebo Harmonic + ROS 2 Jazzy)"
+requires-python = ">=3.10"
+dependencies = [
+  "numpy>=1.26",
+  "gymnasium>=1.0",
+  "stable-baselines3>=2.3",
+  "torch>=2.4",
+  "pyyaml",
+  "matplotlib",
+  "pandas",
+  "tensorboard",
+]
+
+[tool.setuptools]
+packages = ["uav_nav", "uav_nav.planners"]
+
+[tool.setuptools.package-data]
+uav_nav = ["default.yaml"]

@@ -1,0 +1,37 @@
+{
+ "difficulty": 0.75,
+ "episodes": 4383,
+ "timesteps": 450560,
+ "history": [
+  {
+   "timesteps": 145756,
+   "difficulty": 0.25,
+   "episodes": 1445
+  },
+  {
+   "timesteps": 162602,
+   "difficulty": 0.35,
+   "episodes": 1664
+  },
+  {
+   "timesteps": 192366,
+   "difficulty": 0.45,
+   "episodes": 1980
+  },
+  {
+   "timesteps": 278386,
+   "difficulty": 0.55,
+   "episodes": 2821
+  },
+  {
+   "timesteps": 313244,
+   "difficulty": 0.65,
+   "episodes": 3111
+  },
+  {
+   "timesteps": 391690,
+   "difficulty": 0.75,
+   "episodes": 3778
+  }
+ ]
+}

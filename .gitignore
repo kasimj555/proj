@@ -1,0 +1,26 @@
+# colcon / ROS 2
+build/
+install/
+log/
+# Python
+__pycache__/
+*.pyc
+.venv/
+# RL: checkpoints, logs
+*.pt
+*.pth
+*.zip
+runs/
+tensorboard/
+wandb/
+# LaTeX
+*.aux
+*.log
+*.out
+*.synctex.gz
+*.fdb_latexmk
+*.fls
+# misc
+.vscode/
+*.bag
+*.db3
